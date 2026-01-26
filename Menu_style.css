@@ -1,0 +1,57 @@
+/*layout*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  
+}
+.head_item {
+  display: flex;
+  flex-direction: column;
+  margin-right: 1rem;
+  margin-left: 2rem;
+  column-gap: rem;
+  height: 1.2rem;
+}
+
+.profile_con {
+  margin-left: 1rem;
+  display: flex;
+}
+
+.profile_pro img {
+  width: 100px;
+  height: auto;
+  border-radius: 100%;
+}
+
+.RESTAURANT_TITLE {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  margin-left: 1rem;
+  align-self: center;
+  color: gold;
+
+}
+.profile_con svg {
+  display: -ms-grid;
+  flex-direction: column;
+  margin-left: 2rem;
+  color: gold;
+}
